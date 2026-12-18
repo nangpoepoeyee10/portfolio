@@ -37,9 +37,9 @@ export function Hero() {
           <Link href="#projects" className="button primary">
             Explore my work <ArrowDownRight size={17} />
           </Link>
-          <a href={`mailto:${profile.email}`} className="button secondary">
+          <Link href="#contact" className="button secondary">
             Let’s connect <ArrowUpRight size={16} />
-          </a>
+          </Link>
           {profile.resume && (
             <a className="button secondary" href={profile.resume} download>
               <Download size={16} /> Download resume

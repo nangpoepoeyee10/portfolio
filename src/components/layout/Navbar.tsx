@@ -5,7 +5,6 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion, useScroll, useSpring } from 'motion/react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { profile } from '@/data/profile';
 
 const links = ['Home', 'About', 'Experience', 'Skills', 'Projects', 'Certificates', 'Contact'];
 
@@ -77,9 +76,9 @@ export function Navbar() {
           ))}
         </nav>
 
-        <a href={`mailto:${profile.email}`} className="nav-contact">
+        <Link href="/#contact" className="nav-contact">
           Let’s talk <ArrowUpRight size={14} />
-        </a>
+        </Link>
 
         <button
           className="mobile-toggle"
