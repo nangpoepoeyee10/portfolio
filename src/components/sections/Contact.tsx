@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowUpRight, Check, Copy, Download, Linkedin, Mail, MapPin, Send } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Download, Linkedin, MapPin, Send } from 'lucide-react';
 import { profile } from '@/data/profile';
 import { Reveal } from '@/components/ui/Reveal';
 
@@ -42,9 +42,6 @@ export function Contact() {
         <div className="contact-actions">
           <a href={gmailUrl} target="_blank" rel="noreferrer" className="button primary">
             <Send size={16} /> Compose in Gmail <ArrowUpRight size={16} />
-          </a>
-          <a href={`mailto:${profile.email}`} className="button secondary">
-            <Mail size={16} /> Email app
           </a>
           <a href={profile.linkedin} className="button secondary" target="_blank" rel="noreferrer">
             <Linkedin size={16} /> LinkedIn <ArrowUpRight size={15} />

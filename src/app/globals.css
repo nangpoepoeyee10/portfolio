@@ -2205,36 +2205,83 @@ a:hover {
 
 /* Footer */
 
-.footer {
+.site-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(14, 20, 34, 0.55), rgba(9, 13, 22, 0.92));
+  padding-block: 44px 36px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.footer-brand .wordmark {
+  font-size: 24px;
+}
+
+.footer-brand p {
+  font-size: 13.5px;
+  color: #8492ac;
+  margin-top: 6px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-nav a {
+  font-size: 13.5px;
+  color: #93a0b8;
+}
+
+.footer-nav a:hover {
+  color: var(--accent-bright);
+}
+
+.footer-bottom {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding-block: 30px;
+  padding-top: 24px;
 }
 
-.footer .wordmark {
-  font-size: 22px;
-}
-
-.footer > p {
+.footer-bottom p {
   font-size: 13px;
   color: #7785a0;
 }
 
-.footer > div {
+.footer-socials {
   display: flex;
   align-items: center;
-  gap: 24px;
-  font-size: 13px;
-  color: #8c99b0;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-.footer a:not(.wordmark) {
-  display: flex;
+.footer-socials a {
+  display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
+  font-size: 13px;
+  color: #cbd5e1;
+  padding: 6px 12px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.footer-socials a:hover {
+  border-color: var(--border-hover);
+  background: rgba(167, 139, 250, 0.1);
+  color: #ffffff;
 }
 
 /* Back to Top */
@@ -2987,14 +3034,15 @@ a:hover {
     top: calc(100% + 6px);
   }
 
-  .footer {
-    flex-wrap: wrap;
-    gap: 14px;
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
   }
 
-  .footer > div {
-    width: 100%;
-    justify-content: space-between;
+  .footer-nav {
+    gap: 16px;
   }
 
   .project-search-row {
