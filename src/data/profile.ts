@@ -1,5 +1,5 @@
 export const profile = {
-  name: 'Nang Poe Poe Yee', displayName: 'Poe Poe', title: 'Full-Stack Web Developer',
+  name: 'Nang Poe Poe Yee', displayName: 'Poe Poe', title: 'Full-Stack Developer',
   location: 'Yangon, Myanmar', email: 'nangpoepoeyee10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/nangpoepoeyee',
   github: 'https://github.com/nangpoepoeyee10',

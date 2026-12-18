@@ -10,16 +10,16 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: {
-    default: 'Nang Poe Poe Yee — Full-Stack Web Developer',
+    default: 'Nang Poe Poe Yee — Full-Stack Developer',
     template: '%s | Poe Poe',
   },
   description:
-    'Full-stack web developer based in Yangon, Myanmar, with 3+ years of experience across enterprise applications, payment platforms, APIs, and learning systems.',
+    'Full-stack Developer based in Yangon, Myanmar, with 3+ years of experience across enterprise applications, payment platforms, APIs, and learning systems.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
     siteName: 'Poe Poe — Developer Portfolio',
-    title: 'Nang Poe Poe Yee — Full-Stack Web Developer',
+    title: 'Nang Poe Poe Yee — Full-Stack Developer',
     description: 'Thoughtful interfaces. Reliable systems. Real-world solutions.',
   },
   twitter: { card: 'summary_large_image' },

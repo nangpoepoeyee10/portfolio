@@ -27,7 +27,7 @@ export function Hero() {
           Nang Poe Poe Yee<span className="name-dot">.</span>
         </h1>
         <h2>
-          Full-Stack <span>Web Developer</span>
+          Full-Stack <span>Developer</span>
         </h2>
         <p className="hero-description">
           I build scalable web applications and reliable digital solutions — from intuitive

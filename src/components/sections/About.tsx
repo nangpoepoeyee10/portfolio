@@ -43,7 +43,7 @@ export function About() {
             <br />A developer who connects the dots.
           </h3>
           <p>
-            I am a full-stack web developer with over three years of professional experience
+            I am a full-stack Developer with over three years of professional experience
             building and maintaining web applications. My work spans payment platforms, human
             resource systems, accounting software, point-of-sale systems, learning platforms, and
             enterprise solutions.
