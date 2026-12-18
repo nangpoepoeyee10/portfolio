@@ -1,0 +1,5 @@
+import Link from 'next/link';
+import { ArrowUpRight } from 'lucide-react';
+import { Project } from '@/data/projects';
+import { ProjectArt } from './ProjectArt';
+export function ProjectCard({project,index=0}:{project:Project;index?:number}){return <article className="project-card"><Link href={`/projects/${project.slug}`} className="project-art-link" tabIndex={-1} aria-hidden="true"><ProjectArt project={project}/></Link><div className="project-content"><div className="project-category"><span>{project.category}</span><span>{String(index+1).padStart(2,'0')}</span></div><h3><Link href={`/projects/${project.slug}`}>{project.title}<ArrowUpRight size={20}/></Link></h3><p>{project.description}</p><div className="feature-chips">{project.features.slice(0,3).map(feature=><span key={feature}>{feature}</span>)}</div>{project.technologies.length>0&&<div className="technology-tags">{project.technologies.map(tech=><span key={tech}>{tech}</span>)}</div>}<Link href={`/projects/${project.slug}`} className="project-detail">Explore project <ArrowUpRight size={14}/></Link></div></article>;}
