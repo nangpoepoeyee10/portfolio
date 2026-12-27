@@ -37,7 +37,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     email: profile.email,
     sameAs: [profile.linkedin],
     address: { '@type': 'PostalAddress', addressLocality: 'Yangon', addressCountry: 'MM' },
-    alumniOf: { '@type': 'CollegeOrUniversity', name: profile.education.university },
+    alumniOf: profile.education.map((item) => ({
+      '@type': 'EducationalOrganization',
+      name: item.institution,
+    })),
     ...(siteUrl ? { url: siteUrl.toString() } : {}),
   };
 

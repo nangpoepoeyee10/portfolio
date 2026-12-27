@@ -1985,17 +1985,44 @@ a:hover {
   gap: 9px;
 }
 
-.education-card h3 {
-  font-size: 22px;
-  line-height: 1.4;
-  max-width: 340px;
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
   margin-top: 22px;
 }
 
+.education-item + .education-item {
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.education-card h3 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
 .education-card p {
-  font-size: 14.5px;
-  margin-top: 10px;
+  font-size: 14px;
+  margin-top: 6px;
   color: #9ba8bf;
+}
+
+.education-modules {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.education-modules > span {
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  background: rgba(167, 139, 250, 0.06);
+  color: #cbd5e1;
+  border-radius: 6px;
+  padding: 4px 9px;
+  font-size: 11.5px;
+  line-height: 1.4;
 }
 
 .education-line {

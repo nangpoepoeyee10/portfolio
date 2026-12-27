@@ -11,7 +11,7 @@ const highlights = [
   { value: '3+', label: 'Years of professional web development' },
   { value: String(projects.length), label: 'Real-world systems across industries' },
   { value: 'Full-Stack', label: 'Interfaces, APIs, databases & deployment' },
-  { value: 'B.C.Sc', label: 'Computer Science graduate' },
+  { value: 'B.C.Sc · Mini MBA', label: 'Computer Science & Operations Management' },
 ];
 
 export default function Home() {
