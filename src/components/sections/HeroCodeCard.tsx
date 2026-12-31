@@ -109,7 +109,7 @@ export function HeroCodeCard() {
           <div className="code-line">
             <span className="line-number">02</span>
             <code>
-              &nbsp;&nbsp;<span className="code-key">&quot;frontend&quot;</span>: [<b>&quot;React&quot;</b>, <b>&quot;Tailwind&quot;</b>, <b>&quot;Expo&quot;</b>],
+              &nbsp;&nbsp;<span className="code-key">&quot;frontend&quot;</span>: [<b>&quot;React&quot;</b>, <b>&quot;Next.js&quot;</b>, <b>&quot;Tailwind&quot;</b>],
             </code>
           </div>
           <div className="code-line">

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Code2, Database, Cloud, Terminal, Wrench, Layers } from 'lucide-react';
 import {
   SiReact,
+  SiNextdotjs,
   SiHtml5,
   SiCss,
   SiJavascript,
@@ -21,6 +22,8 @@ import {
   SiGit,
   SiDocker,
   SiPrisma,
+  SiOdoo,
+  SiMoodle,
   SiGraphql,
   SiCloudflare,
 } from '@icons-pack/react-simple-icons';
@@ -30,6 +33,8 @@ import { Reveal } from '@/components/ui/Reveal';
 
 const techIcons: Record<string, React.ElementType> = {
   React: SiReact,
+  'Next.js': SiNextdotjs,
+  'React Native': SiReact,
   HTML5: SiHtml5,
   CSS3: SiCss,
   JavaScript: SiJavascript,
@@ -47,6 +52,8 @@ const techIcons: Record<string, React.ElementType> = {
   Git: SiGit,
   Docker: SiDocker,
   Prisma: SiPrisma,
+  Odoo: SiOdoo,
+  Moodle: SiMoodle,
   GraphQL: SiGraphql,
   Cloudflare: SiCloudflare,
 };
